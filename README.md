@@ -34,11 +34,11 @@ On each Windows PC, pull the current Flight Deck repository and open your shared
 Obsidian vault with Obsidian Git automatic sync enabled. Run this once from the
 Flight Deck folder in PowerShell.
 
-    & '.\tools\Connect-Flight-Deck.ps1'
+    powershell -NoProfile -ExecutionPolicy RemoteSigned -File ".\tools\Connect-Flight-Deck.ps1"
 
 Pass -VaultPath if the vault is in a different location. The setup starts the
 local progress bridge, adds it to Windows Startup, and opens Flight Deck in the
-default browser. Run it again if you want to pair another browser on the PC.
+default browser. Use the browser that already has your Learn progress.
 Allow access to the local helper if the browser asks, then open each module from
 the published Flight Deck site. The first connection imports checkmarks already
 saved by that browser on the published site.
