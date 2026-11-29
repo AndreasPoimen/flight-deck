@@ -67,7 +67,7 @@ window.NOV29_QUIZZES=[
       "A higher aspect ratio reduces the wing area"
     ],
     "answer": "A",
-    "explanation": "A longer, thinner wing needs more structure to carry the same lift. A longer span means a larger root bending moment, so a heavier spar for the same lift. Aero- dynamics gains (less induced drag) are traded against this weight.",
+    "explanation": "A longer, thinner wing needs more structure to carry the same lift. A longer span means a larger root bending moment, so a heavier spar for the same lift. Aerodynamics gains (less induced drag) are traded against this weight.",
     "source": "sizingQuiz",
     "page": 1,
     "solution": "sizingQuizSolutions",
@@ -105,7 +105,7 @@ window.NOV29_QUIZZES=[
       "Stays the same"
     ],
     "answer": "C",
-    "explanation": "Less than doubles, because the aircraft gets lighter as it burns fuel. The cruise fraction is e−x, and doubling the range squares it. For example 0.92 becomes 0.846: the fuel burned rises from 8% to 15.4%, less than double, because the aircraft burns fuel and gets lighter as it flies.",
+    "explanation": "Less than doubles, because the aircraft gets lighter as it burns fuel. The cruise fraction is exp(−x), and doubling the range squares it. For example 0.92 becomes 0.846: the fuel burned rises from 8% to 15.4%, less than double, because the aircraft burns fuel and gets lighter as it flies.",
     "source": "sizingQuiz",
     "page": 1,
     "solution": "sizingQuizSolutions",
@@ -124,7 +124,7 @@ window.NOV29_QUIZZES=[
       "0.97"
     ],
     "answer": "C",
-    "explanation": "0.92. R/V = 1000/400 = 2.5 hr, so RC/(V L/D) = 2.5 × 0.5/15 = 0.0833 and e−0.0833 = 0.920. Keeping R/V in hours matches C in 1/hr.",
+    "explanation": "0.92. R/V = 1000/400 = 2.5 hr, so RC/(V L/D) = 2.5 × 0.5/15 = 0.0833 and exp(−0.0833) = 0.920. Keeping R/V in hours matches C in 1/hr.",
     "source": "sizingQuiz",
     "page": 2,
     "solution": "sizingQuizSolutions",
@@ -292,7 +292,7 @@ window.NOV29_QUIZZES=[
       "Aileron reversal",
       "Flutter",
       "Adverse yaw",
-      "Dutch roll Answer grid Question 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 Answer"
+      "Dutch roll"
     ],
     "answer": "A",
     "explanation": "Aileron reversal. Aileron reversal. Common cures are an inboard (high-speed) aileron, spoilers for roll control, or rolling tails on fighters.",
@@ -314,7 +314,7 @@ window.NOV29_QUIZZES=[
       "Both A and D are dominated by induced drag, because both are at positive lift"
     ],
     "answer": "A",
-    "explanation": "At A the drag is mostly parasite (fast flight); at D it is mostly induced (slow flight) At A the lift coefficient is low (high speed): induced drag is only about a third of the parasite drag. At D the lift coefficient is high (low speed): induced drag is more than five times the parasite drag. Induced drag grows as C2L (and falls with speed), while parasite drag is independent of CL. Lecture: Week 10",
+    "explanation": "At A the drag is mostly parasite (fast flight); at D it is mostly induced (slow flight) At A the lift coefficient is low (high speed): induced drag is only about a third of the parasite drag. At D the lift coefficient is high (low speed): induced drag is more than five times the parasite drag. Induced drag grows as CL² (and falls with speed), while parasite drag is independent of CL. Lecture: Week 10",
     "source": "reviewQuiz",
     "page": 1,
     "solution": "reviewSolutions",
@@ -371,7 +371,7 @@ window.NOV29_QUIZZES=[
       "Less drag and a higher critical Mach number, with the wing weight unchanged"
     ],
     "answer": "B",
-    "explanation": "More drag and a lower critical Mach number, but a lighter wing and more fuel volume. A thicker section has more separation (more drag) and a lower Mcrit, because the flow over a fatter upper surface speeds up more. But the deeper spar is more efficient, so the structure is lighter (wing weight ∝ 1/√t/c), and there is more volume for fuel. This is a trade study, not a free choice. Lecture: Week 5",
+    "explanation": "More drag and a lower critical Mach number, but a lighter wing and more fuel volume. A thicker section has more separation (more drag) and a lower Mcrit, because the flow over a fatter upper surface speeds up more. But the deeper spar is more efficient, so the structure is lighter (wing weight ∝ 1/√(t/c)), and there is more volume for fuel. This is a trade study, not a free choice. Lecture: Week 5",
     "source": "reviewQuiz",
     "page": 1,
     "solution": "reviewSolutions",
@@ -409,7 +409,7 @@ window.NOV29_QUIZZES=[
       "A higher W0/S means a smaller, lighter wing; a higher A means a longer span and a heavier wing"
     ],
     "answer": "D",
-    "explanation": "A higher W0/S means a smaller, lighter wing; a higher A means a longer span and a heavier wing. Wing loading is weight per unit area, so for a given weight a higher W0/S means a smaller wing, with less skin and structure. Wing weight rises roughly with √A, because a longer span raises the bending moment at the root. The exponents come from fitting data, but their signs follow the physics. This is why the refined equation reacts to the design point and the simple A W C0 equation cannot. Lecture: Weeks 6 and 9",
+    "explanation": "A higher W0/S means a smaller, lighter wing; a higher A means a longer span and a heavier wing. Wing loading is weight per unit area, so for a given weight a higher W0/S means a smaller wing, with less skin and structure. Wing weight rises roughly with √A, because a longer span raises the bending moment at the root. The exponents come from fitting data, but their signs follow the physics. This is why the refined equation reacts to the design point and the simple A W0^C equation cannot. Lecture: Weeks 6 and 9",
     "source": "reviewQuiz",
     "page": 1,
     "solution": "reviewSolutions",
@@ -428,7 +428,7 @@ window.NOV29_QUIZZES=[
       "At high W /S the wing is larger, so the parasite drag takes over from the induced drag"
     ],
     "answer": "C",
-    "explanation": "At high W /S the induced drag, which grows with W /S, takes over from parasite drag. In cruise, T /W = qCD0W /S + W /SqπAe . The first (parasite) term falls with W /S and dominates on the left; the second (induced) term grows with W /S and dominates on the right. A higher W /S means a smal ler wing, not a larger one. Lecture: Week 8",
+    "explanation": "At high W /S the induced drag, which grows with W /S, takes over from parasite drag. In cruise, T /W = qCD0/(W/S) + (W/S)/(qπAe) . The first (parasite) term falls with W /S and dominates on the left; the second (induced) term grows with W /S and dominates on the right. A higher W /S means a smaller wing, not a larger one. Lecture: Week 8",
     "source": "reviewQuiz",
     "page": 2,
     "solution": "reviewSolutions",
@@ -534,7 +534,7 @@ window.NOV29_QUIZZES=[
   {
     "id": "test-review-13",
     "number": 13,
-    "prompt": "Suppose (L/D)max of a jet transport rises, while the statistical empty-weight relation We/W0 = A W C0 Kvs and the mission stay the same. After the sizing is repeated, the take-off weight W0…",
+    "prompt": "Suppose (L/D)max of a jet transport rises, while the statistical empty-weight relation We/W0 = A W0^C Kvs and the mission stay the same. After the sizing is repeated, the take-off weight W0…",
     "options": [
       "Falls by more than the fuel saved, because less fuel also needs less structure",
       "Stays the same, because the payload and the crew fix the size of the aircraft",
@@ -591,7 +591,7 @@ window.NOV29_QUIZZES=[
   {
     "id": "test-review-16",
     "number": 16,
-    "prompt": "A wing section is tested at Re = 1 × 106, and the real wing will fly at Re = 1 × 107. Which statement is the most reasonable?",
+    "prompt": "A wing section is tested at Re = 1 × 10⁶, and the real wing will fly at Re = 1 × 10⁷. Which statement is the most reasonable?",
     "options": [
       "The lift-curve slope is ten times larger at the higher Re, in proportion to Re",
       "All the coefficients are identical, because they are dimensionless numbers",
@@ -618,7 +618,7 @@ window.NOV29_QUIZZES=[
       "Landing limit moves left (lower W /S allowed); take-off line moves up (more T /W needed)"
     ],
     "answer": "A",
-    "explanation": "Landing limit moves right (higher W /S allowed); take-off line moves down (less T /W needed) The landing limit comes from W /S = 12ρV 2CL,max-type relations, so a larger CL,max allows a larger W /S: the vertical line moves right. In the take-off relation W /S = TOP σ CLTO (T /W ), a larger CLTO means less T /W for the same W /S, so the line rotates downwards. Better high-lift devices are the first thing to try when one requirement forces an unreasonable W /S. Lecture: Week 8",
+    "explanation": "Landing limit moves right (higher W /S allowed); take-off line moves down (less T /W needed) The landing limit comes from W /S = ½ρV²CL,max-type relations, so a larger CL,max allows a larger W /S: the vertical line moves right. In the take-off relation W /S = TOP σ CLTO (T /W ), a larger CLTO means less T /W for the same W /S, so the line rotates downwards. Better high-lift devices are the first thing to try when one requirement forces an unreasonable W /S. Lecture: Week 8",
     "source": "reviewQuiz",
     "page": 3,
     "solution": "reviewSolutions",
@@ -762,7 +762,7 @@ window.NOV29_QUIZZES=[
   {
     "id": "test-review-25",
     "number": 25,
-    "prompt": "In the aerofoil NACA 632-415, what do the last three digits, 415, tell us?",
+    "prompt": "In the aerofoil NACA 63₂-415, what do the last three digits, 415, tell us?",
     "options": [
       "A design cl of 0.6 and a thickness of 15% of the chord",
       "A maximum camber of 4% at 15% of the chord, as in a 4-digit section",
@@ -846,7 +846,7 @@ window.NOV29_QUIZZES=[
       "It rotates upwards: more T /W is needed at every W /S for the same distance"
     ],
     "answer": "D",
-    "explanation": "It rotates upwards: more T /W is needed at every W /S for the same distance. From TOP = W /Sσ CLTO (T /W ) , at a fixed distance, T /W = W /STOP σ CLTO . A smaller σ gives a larger T /W at every W /S, so the line is steeper. Hot, high fields need a bigger wing (lower W /S) or more thrust or more lift from the flaps. Lecture: Week 8",
+    "explanation": "It rotates upwards: more T /W is needed at every W /S for the same distance. From TOP = (W/S)/[σ CLTO (T/W)] , at a fixed distance, T /W = (W/S)/(TOP σ CLTO) . A smaller σ gives a larger T /W at every W /S, so the line is steeper. Hot, high fields need a bigger wing (lower W /S) or more thrust or more lift from the flaps. Lecture: Week 8",
     "source": "reviewQuiz",
     "page": 4,
     "solution": "reviewSolutions",
@@ -900,7 +900,7 @@ window.NOV29_QUIZZES=[
       "Reduce the structural weight of the wing, because the root bending moment falls",
       "Raise the lift-curve slope, so that the wing gives more lift at low speed",
       "Make the aircraft fit into smaller hangars and onto carrier decks",
-      "Keep the wing inside the Mach cone, so that the normal flow stays subsonic Answer grid Question 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 Answer Question 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 Answer"
+      "Keep the wing inside the Mach cone, so that the normal flow stays subsonic"
     ],
     "answer": "D",
     "explanation": "Keep the wing inside the Mach cone, so that the normal flow stays subsonic. High sweep keeps the wing inside the Mach cone, so the wing meets only the (subsonic) normal component of the speed and the wave drag stays low. Sweep actually reduces the lift-curve slope and raises the structural weight (Wwing ∝ 1/ cos Λ), so those are costs, not reasons. Lecture: Week 6",

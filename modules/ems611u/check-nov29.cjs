@@ -25,6 +25,7 @@ close(calc('dr1-budget')[1].value,97.1146,.001);close(calc('dr1-budget')[3].valu
 close(calc('shifted-polar',{clmin:0})[4].value,1/(2*Math.sqrt(.018/(Math.PI*9*.8))),1e-10);
 assert.throws(()=>calc('twinjet-match',{lapse:0}));assert.throws(()=>calc('tail-controls',{outer:.4}));assert.throws(()=>calc('dr1-budget',{w:900}));
 assert.equal(NOV29_QUIZZES.length,48);
+for(const q of NOV29_QUIZZES)assert.ok(!/Answer\s+grid/.test(q.prompt+' '+q.options.join(' ')),q.id);
 assert.equal(NOV29_QUIZZES.filter(q=>q.id.startsWith('w9-')).map(q=>q.answer).join(''),'DBAADCCDBCACDBBA');
 assert.equal(NOV29_QUIZZES.filter(q=>q.id.startsWith('test-')).map(q=>q.answer).join(''),'AABBCDCDCBA BABB CACD D ACD BDCACDABD'.replaceAll(' ',''));
 for(const q of NOV29_QUIZZES){assert.equal(q.options.length,4,q.id);assert.ok(q.explanation,q.id);for(const [source,page] of [[q.source,q.page],[q.solution,q.solutionPage]])assert.ok(page>0&&page<=STUDY_DATA.sources[source].pages,q.id);}
