@@ -43,3 +43,10 @@ Practice tab: 6 numerical templates with randomized inputs and checked answers, 
 October update: added both typed example papers (9 pages, 6 main questions), original PDFs, searchable text, worked explanations, source discrepancy notes and similar generated variants. Explore tab provides 3 interactive diagrams and 8 component explanations with verified NASA links. Future lecture notes and papers should retain source IDs and page references; update sources, search and question data together.
 
 Update files: `papers.js` contains supplied questions, solutions and source checks; `practice.js` holds generated templates; `explore.js` contains component pop-ups and NASA references. Preserve original inputs and label generated variants. Verify new answers, retain source-specific assumptions, copy original PDFs into `sources/`, and update page counts and search. Run `node tools/check-site.cjs`, `node tools/check-practice.cjs`, and `node tools/browser-check.cjs` after relevant changes. The add/integrate/finish scripts are one-time migration helpers, not repeatable build commands.
+
+
+## 29 November 2026 material update
+
+Added all 14 new EMS611U Downloads PDFs (174 pages), bringing the source library to 40 PDFs / 599 pages. The existing design and progress identifiers are retained. New extension scripts add 14 lessons, 6 calculators, 13 worked revision cards and all 48 supplied Week 9/test-review quiz questions. Weeks 9 and 10 are appended to the established learning sequence; the matching example extends Week 8.
+
+Source conventions are explained in context, including the Week 8 TOP substitution, simple mean chord versus MAC, payload drops, and the separate DR-1 fixed-weight and target-mission budgets. Original PDFs remain unchanged. Run `node check-nov29.cjs` for source, link, quiz-key and numerical checks.
