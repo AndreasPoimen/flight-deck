@@ -27,3 +27,24 @@ M.I.D.A.S. stays on its current GitHub Pages site and uses its existing services
 Edit the original local hub/module websites, then run node tools/build-flight-deck.cjs from EMS612U. Upload the refreshed contents of flight-deck-github to this repository and commit. The publishing folder is a generated copy; update original sources first so future builds retain your changes.
 
 Official guide: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+
+## Automatic Learn progress through Obsidian
+
+On each Windows PC, pull the current Flight Deck repository and open your shared
+Obsidian vault with Obsidian Git automatic sync enabled. Run this once from the
+Flight Deck folder in PowerShell.
+
+    & '.\tools\Connect-Flight-Deck.ps1'
+
+Pass -VaultPath if the vault is in a different location. The setup starts the
+local progress bridge, adds it to Windows Startup, and opens Flight Deck in the
+default browser. Run it again if you want to pair another browser on the PC.
+Allow access to the local helper if the browser asks, then open each module from
+the published Flight Deck site. The first connection imports checkmarks already
+saved by that browser on the published site.
+
+Checkmarks save to Flight Deck Progress in the vault. Obsidian Git sends that
+folder to the other PC on its normal sync interval while the vault is open.
+The two PCs write separate files. Flight Deck uses the latest change to each
+lesson, including when a lesson is unchecked. Browsers without a local bridge
+keep their own progress in browser storage.
